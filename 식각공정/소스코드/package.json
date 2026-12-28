@@ -1,0 +1,21 @@
+{
+  "name": "etch-chamber",
+  "version": "1.0.0",
+  "private": true,
+  "description": "식각 공정 HMI (가상 센서)",
+  "author": "",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node tools/build.js && electron out/etch",
+    "test": "node --test \"test/*.test.js\"",
+    "build": "node tools/build.js",
+    "dist": "node tools/dist.js"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans-kr": "^5.3.1",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2"
+  }
+}

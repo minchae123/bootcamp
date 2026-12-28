@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:">
+<title>식각 공정</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <header class="head">
+    <div class="brand"><h1>식각 공정</h1><span>플라즈마로 필요 없는 막을 깎아 무늬 새기기</span></div>
+    <nav class="tabs" aria-label="화면">
+      <button data-view="run" aria-selected="true">운전 화면</button><button data-view="film">식각 분석</button><button data-view="trend">전체 추세</button><button data-view="list">센서 목록</button><button data-view="log">경보·웨이퍼 이력</button>
+    </nav>
+    <span class="fill"></span>
+    <div class="kpis" id="kpis"></div>
+    <div class="link" id="link"></div>
+  </header>
+  <main class="views">
+    <section id="v-run" class="opview">
+      <div class="stage" id="stage"><div class="hud tr"><span class="hint">진행 속도</span><div class="seg" id="speed"><button data-x="1">실제 속도</button><button data-x="2">2배</button><button data-x="5">5배</button><button data-x="10">10배</button></div></div></div>
+      <div class="lower" id="lower"></div>
+      <aside class="panel side" id="side"></aside>
+    </section>
+    <section id="v-film" class="page" hidden></section>
+    <section id="v-trend" class="page" hidden></section>
+    <section id="v-list" class="page" hidden></section>
+    <section id="v-log" class="page" hidden></section>
+  </main>
+  <footer class="foot" id="foot"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
