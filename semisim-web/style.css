@@ -15,3 +15,12 @@ header{box-shadow:0 2px 8px rgba(41,52,43,.035)}
 .stage-title{color:#28362d}.stage-progress i{background:#76a584}.pill{font-weight:600}.panel-head{background:#fdfdfb}.equipment{background:#f8f9f5}.equipment.selected{background:#eaf3e8}.sensor-tile strong{color:#314b39}.sensor-tile strong.red{color:var(--red)}
 .hero-caption{padding:20px 20px 15px;background:linear-gradient(transparent,rgba(255,255,255,.96) 54%);color:#22352a;text-shadow:0 1px 3px #fff}.hero-caption span.pill{text-shadow:none}
 #toast{background:#eaf4eb;color:#255439;box-shadow:0 4px 15px #30463225}
+
+/* Live visual simulation: existing machine render + transparent, process-specific motion. */
+.process-visual{position:relative;width:100%;height:100%;overflow:hidden;isolation:isolate}
+.process-visual img,.stage-card .process-visual img,.hero .process-visual img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform:none}
+.process-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block;z-index:1}
+.stage-img:after{pointer-events:none;z-index:2}.stage-img>span{z-index:3}
+.hero>.process-visual{position:absolute;inset:0;height:100%}
+.hero-caption{z-index:2;pointer-events:none}
+.stage-card:hover .process-visual img{transform:none}
