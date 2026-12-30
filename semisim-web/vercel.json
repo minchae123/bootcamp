@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","outputDirectory":"dist","rewrites":[{"source":"/dashboard/:path*","destination":"/index.html"},{"source":"/dashboard","destination":"/index.html"}]}
